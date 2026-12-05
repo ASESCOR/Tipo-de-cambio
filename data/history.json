@@ -1378,5 +1378,15 @@
     "officialUpdatedAt": "2026-12-04T00:00:00.000Z",
     "binanceUpdatedAt": "2026-12-04T21:01:09.209Z",
     "updatedAt": "2026-12-05T02:27:30.488Z"
+  },
+  {
+    "date": "2026-12-05",
+    "label": "05-dic",
+    "usdt": 12.09,
+    "tco": 12.07,
+    "reference": 12.07,
+    "officialUpdatedAt": "2026-12-04T00:00:00.000Z",
+    "binanceUpdatedAt": "2026-12-04T21:01:09.209Z",
+    "updatedAt": "2026-12-05T13:22:29.974Z"
   }
 ]
