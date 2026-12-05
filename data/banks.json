@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T13:22:30.279Z",
-  "sourceReadAt": "05/12, 08:48",
+  "updatedAt": "2026-12-05T21:54:18.291Z",
+  "sourceReadAt": "05/12, 17:48",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -26,9 +26,9 @@
     {
       "name": "Banco Unión",
       "short": "UNI",
-      "rate": 12.37,
-      "buy": 11.07,
-      "difference": 0.28,
+      "rate": 12.38,
+      "buy": 11.09,
+      "difference": 0.29,
       "brand": "#005aa9",
       "ink": "#ffffff"
     },
