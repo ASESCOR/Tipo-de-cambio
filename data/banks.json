@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T21:54:18.291Z",
-  "sourceReadAt": "05/12, 17:48",
+  "updatedAt": "2026-12-06T03:15:25.713Z",
+  "sourceReadAt": "05/12, 22:48",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -51,6 +51,15 @@
       "ink": "#ffffff"
     },
     {
+      "name": "Banco Económico",
+      "short": "ECO",
+      "rate": 12.39,
+      "buy": 11.09,
+      "difference": 0.3,
+      "brand": "#ef3340",
+      "ink": "#ffffff"
+    },
+    {
       "name": "Banco Fortaleza",
       "short": "FOR",
       "rate": 12.39,
@@ -69,15 +78,6 @@
       "ink": "#ffffff"
     },
     {
-      "name": "Mercantil Santa Cruz",
-      "short": "BMSC",
-      "rate": 12.39,
-      "buy": 10.99,
-      "difference": 0.3,
-      "brand": "#6b8e23",
-      "ink": "#ffffff"
-    },
-    {
       "name": "Banco FIE",
       "short": "FIE",
       "rate": 12.44,
@@ -87,12 +87,12 @@
       "ink": "#ffffff"
     },
     {
-      "name": "Banco Económico",
-      "short": "ECO",
-      "rate": 12.33,
-      "buy": 11.03,
-      "difference": 0.24,
-      "brand": "#ef3340",
+      "name": "Mercantil Santa Cruz",
+      "short": "BMSC",
+      "rate": 12.39,
+      "buy": 10.99,
+      "difference": 0.3,
+      "brand": "#6b8e23",
       "ink": "#ffffff"
     }
   ]
