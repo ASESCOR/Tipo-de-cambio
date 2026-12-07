@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T03:31:42.515Z",
-  "sourceReadAt": "06/12, 22:48",
+  "updatedAt": "2026-12-07T15:25:18.736Z",
+  "sourceReadAt": "07/12, 10:48",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -8,18 +8,18 @@
     {
       "name": "Banco Bisa",
       "short": "BISA",
-      "rate": 12.32,
+      "rate": 12.22,
       "buy": 11.39,
-      "difference": 0.23,
+      "difference": 0.13,
       "brand": "#f2c500",
       "ink": "#222222"
     },
     {
       "name": "BancoSol",
       "short": "SOL",
-      "rate": 12.32,
-      "buy": 10.86,
-      "difference": 0.23,
+      "rate": 12.34,
+      "buy": 10.88,
+      "difference": 0.25,
       "brand": "#6f2da8",
       "ink": "#ffffff"
     },
