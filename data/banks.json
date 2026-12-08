@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T05:03:17.784Z",
-  "sourceReadAt": "08/12, 00:48",
+  "updatedAt": "2026-12-08T18:30:43.716Z",
+  "sourceReadAt": "08/12, 14:14",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -17,28 +17,10 @@
     {
       "name": "BancoSol",
       "short": "SOL",
-      "rate": 12.34,
-      "buy": 10.88,
-      "difference": 0.24,
+      "rate": 12.35,
+      "buy": 10.89,
+      "difference": 0.25,
       "brand": "#6f2da8",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "Banco Unión",
-      "short": "UNI",
-      "rate": 12.38,
-      "buy": 11.09,
-      "difference": 0.28,
-      "brand": "#005aa9",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "Banco Fortaleza",
-      "short": "FOR",
-      "rate": 12.39,
-      "buy": 11.79,
-      "difference": 0.29,
-      "brand": "#f59e0b",
       "ink": "#ffffff"
     },
     {
@@ -69,12 +51,30 @@
       "ink": "#ffffff"
     },
     {
+      "name": "Banco Fortaleza",
+      "short": "FOR",
+      "rate": 12.4,
+      "buy": 11.8,
+      "difference": 0.3,
+      "brand": "#f59e0b",
+      "ink": "#ffffff"
+    },
+    {
       "name": "Banco Ganadero",
       "short": "GAN",
       "rate": 12.4,
       "buy": null,
       "difference": 0.3,
       "brand": "#3f7f2f",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "Banco Unión",
+      "short": "UNI",
+      "rate": 12.4,
+      "buy": 11.1,
+      "difference": 0.3,
+      "brand": "#005aa9",
       "ink": "#ffffff"
     },
     {
