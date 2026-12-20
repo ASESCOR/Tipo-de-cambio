@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:00:03.133Z",
-  "sourceReadAt": "19/12, 20:50",
+  "updatedAt": "2026-12-20T08:13:25.744Z",
+  "sourceReadAt": "20/12, 03:50",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -69,21 +69,21 @@
       "ink": "#ffffff"
     },
     {
+      "name": "Banco Unión",
+      "short": "UNI",
+      "rate": 12.04,
+      "buy": 10.74,
+      "difference": 0.3,
+      "brand": "#005aa9",
+      "ink": "#ffffff"
+    },
+    {
       "name": "Mercantil Santa Cruz",
       "short": "BMSC",
       "rate": 12.04,
       "buy": 10.73,
       "difference": 0.3,
       "brand": "#6b8e23",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "Banco Unión",
-      "short": "UNI",
-      "rate": 12.05,
-      "buy": 10.75,
-      "difference": 0.31,
-      "brand": "#005aa9",
       "ink": "#ffffff"
     },
     {
