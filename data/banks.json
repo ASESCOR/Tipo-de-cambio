@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T15:54:13.590Z",
-  "sourceReadAt": "22/12, 11:11",
+  "updatedAt": "2026-12-22T21:28:56.312Z",
+  "sourceReadAt": "22/12, 16:33",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -63,9 +63,18 @@
       "name": "Banco Ganadero",
       "short": "GAN",
       "rate": 12.01,
-      "buy": null,
+      "buy": 10.8,
       "difference": 0.3,
       "brand": "#3f7f2f",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "Banco Unión",
+      "short": "UNI",
+      "rate": 12.01,
+      "buy": 10.71,
+      "difference": 0.3,
+      "brand": "#005aa9",
       "ink": "#ffffff"
     },
     {
@@ -75,15 +84,6 @@
       "buy": 10.7,
       "difference": 0.3,
       "brand": "#6b8e23",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "Banco Unión",
-      "short": "UNI",
-      "rate": 12.04,
-      "buy": 10.74,
-      "difference": 0.33,
-      "brand": "#005aa9",
       "ink": "#ffffff"
     },
     {
