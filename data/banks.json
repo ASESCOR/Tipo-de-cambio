@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T00:23:39.810Z",
-  "sourceReadAt": "23/12, 19:33",
+  "updatedAt": "2026-12-24T08:53:23.305Z",
+  "sourceReadAt": "24/12, 04:03",
   "source": "https://www.dolarbluebolivia.click/bancos/",
   "automatic": true,
   "note": "Precios publicados por cada banco y obtenidos automáticamente de Dólar Blue Bolivia. El valor en ventanilla o aplicación puede ser distinto.",
@@ -8,8 +8,8 @@
     {
       "name": "Banco Bisa",
       "short": "BISA",
-      "rate": 11.87,
-      "buy": 10.97,
+      "rate": 11.88,
+      "buy": 10.98,
       "difference": 0.2,
       "brand": "#f2c500",
       "ink": "#222222"
@@ -19,35 +19,8 @@
       "short": "SOL",
       "rate": 11.92,
       "buy": 10.5,
-      "difference": 0.25,
+      "difference": 0.24,
       "brand": "#6f2da8",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "BCP",
-      "short": "BCP",
-      "rate": 11.97,
-      "buy": 11.17,
-      "difference": 0.3,
-      "brand": "#0055b8",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "BNB",
-      "short": "BNB",
-      "rate": 11.97,
-      "buy": 10.87,
-      "difference": 0.3,
-      "brand": "#149b49",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "Banco Económico",
-      "short": "ECO",
-      "rate": 11.97,
-      "buy": 10.67,
-      "difference": 0.3,
-      "brand": "#ef3340",
       "ink": "#ffffff"
     },
     {
@@ -55,17 +28,8 @@
       "short": "FOR",
       "rate": 11.97,
       "buy": 11.37,
-      "difference": 0.3,
+      "difference": 0.29,
       "brand": "#f59e0b",
-      "ink": "#ffffff"
-    },
-    {
-      "name": "Banco Ganadero",
-      "short": "GAN",
-      "rate": 11.97,
-      "buy": 10.8,
-      "difference": 0.3,
-      "brand": "#3f7f2f",
       "ink": "#ffffff"
     },
     {
@@ -73,15 +37,51 @@
       "short": "UNI",
       "rate": 11.97,
       "buy": 10.67,
-      "difference": 0.3,
+      "difference": 0.29,
       "brand": "#005aa9",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "BCP",
+      "short": "BCP",
+      "rate": 11.98,
+      "buy": 11.18,
+      "difference": 0.3,
+      "brand": "#0055b8",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "BNB",
+      "short": "BNB",
+      "rate": 11.98,
+      "buy": 10.88,
+      "difference": 0.3,
+      "brand": "#149b49",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "Banco Económico",
+      "short": "ECO",
+      "rate": 11.98,
+      "buy": 10.68,
+      "difference": 0.3,
+      "brand": "#ef3340",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "Banco Ganadero",
+      "short": "GAN",
+      "rate": 11.98,
+      "buy": 10.8,
+      "difference": 0.3,
+      "brand": "#3f7f2f",
       "ink": "#ffffff"
     },
     {
       "name": "Mercantil Santa Cruz",
       "short": "BMSC",
-      "rate": 11.97,
-      "buy": 10.66,
+      "rate": 11.98,
+      "buy": 10.67,
       "difference": 0.3,
       "brand": "#6b8e23",
       "ink": "#ffffff"
@@ -91,7 +91,7 @@
       "short": "FIE",
       "rate": 12.02,
       "buy": 10.67,
-      "difference": 0.35,
+      "difference": 0.34,
       "brand": "#df1683",
       "ink": "#ffffff"
     }
