@@ -1662,11 +1662,11 @@
   {
     "date": "2027-01-02",
     "label": "02-ene",
-    "usdt": 11.995,
+    "usdt": 11.99,
     "tco": 11.9,
     "reference": 11.9,
-    "officialUpdatedAt": "2027-01-01T00:00:00.000Z",
-    "binanceUpdatedAt": "2027-01-02T01:11:39.857Z",
-    "updatedAt": "2027-01-02T06:22:25.803Z"
+    "officialUpdatedAt": "2027-01-02T00:00:00.000Z",
+    "binanceUpdatedAt": "2027-01-02T15:06:27.408Z",
+    "updatedAt": "2027-01-02T15:21:23.955Z"
   }
 ]
